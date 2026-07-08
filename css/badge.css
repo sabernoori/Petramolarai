@@ -1,0 +1,6 @@
+  .w-webflow-badge,
+  .webflow-badge,
+  [data-wf-badge] {
+    display: none !important;
+    visibility: hidden !important;
+  }
